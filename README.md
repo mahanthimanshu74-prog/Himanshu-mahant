@@ -1,2 +1,1 @@
-# Himanshu-mahant
-Author - Himanshu Mahant
+# Himanshu-mahant Author - Himanshu Mahant
